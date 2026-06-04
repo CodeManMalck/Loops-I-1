@@ -6,3 +6,6 @@ while (x <= 10) {
 } 
 
 // Then write the for loop version below
+for(let i = 0; i <= 10; i++){
+    console.log("This second loop is on iteration #: " + i);
+}
